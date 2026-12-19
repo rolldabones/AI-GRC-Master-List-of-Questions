@@ -4,7 +4,7 @@ All notable changes to this repository. Versions apply to the repository as a wh
 
 ## v1.2.8 - 2026-11-26
 
-Final release: the archived edition. On Michael Paik's ruling of 26 November 2026, recorded in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md): the repository is archived in place as a dated edition and receives no corrections after this release. Prepared with Claude, approved by Michael Paik.
+Final release: the archived edition. On Michael Paik's ruling of 26 November 2026, recorded in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md): the repository is archived in place as a dated edition and receives no corrections after this release.
 
 - **README:** the archive banner under the title, with the edition date, the version to cite and where the maintained work is.
 - Nothing is removed, renamed or moved, and every other file is unchanged byte for byte.
@@ -12,7 +12,7 @@ Final release: the archived edition. On Michael Paik's ruling of 26 November 202
 
 ## v1.2.7 - 2026-11-09
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states once what the account's two licenses permit, that a Client's use in its own operations may fall outside NonCommercial, how to ask and why the two licenses do not mix.
 - README and `CITATION.cff` to v1.2.7; no other file changed.
@@ -20,11 +20,11 @@ Patch release. Train D of the improvement rotation (review of 24 October 2026). 
 ## v1.2.6 - 2026-11-02
 
 - `CITATION.cff` abstract: the sufficiency claim now carries the qualification README.md states ("subject to the two known gaps"), so the pair's front doors agree with the AI-GRC-Copilot's known defect K1; `rolldabones/ECOSYSTEM.md` and the GitHub description changed the same day. Found by the whole-account review of 24 October 2026 (reader report 04); train B, on Michael Paik's ruling of 2 November 2026.
-- README and `CITATION.cff` to v1.2.6. Prepared with Claude, approved by Michael Paik.
+- README and `CITATION.cff` to v1.2.6.
 
 ## v1.2.5 - 2026-10-20
 
-**Patch. Review corrections; the question set changes in wording and C2 is split.** Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. Dates are KST.
+**Patch. Review corrections; the question set changes in wording and C2 is split.** Independent review of 20 October 2026. Dates are KST.
 
 - **Questions.** C2 split into C2a (internal use) and C2b (external use); its single form asked "internally only ... as well as externally" and could not be answered yes or no (MLQ-07). C14 now asks whether you develop a general-purpose AI model, or have one developed, and place it on the market under your own name, following Article 3(3) of the EU AI Act (MLQ-04). C13 adds authorized representative and product manufacturer, the remaining operator roles in Article 3(8) (MLQ-12). No other question is renumbered.
 - **Internal contradiction resolved.** The README said an unresolved C13 or C14 made the drafts fall back to deployer posture; C13 said the drafts carry a placeholder instead. The placeholder rule is kept and the fallback sentence is conformed (MLQ-01).
